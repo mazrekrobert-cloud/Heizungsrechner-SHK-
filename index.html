@@ -54,6 +54,38 @@ footer{border-top-color:#294363;background:#06172b;color:#91a9c1}footer b{color:
 @media(max-width:540px){.segment{grid-template-columns:repeat(2,minmax(0,1fr))}.segment span{min-height:38px}.brandsub{line-height:1.3}}
 @media print{body{color:#111;background:#fff}.panel,.summary{color:#111;background:#fff;box-shadow:none}.panel h2,.summary h2,.summary .big,.summary .stat strong,.comparetop .amount{color:#111}.muted,.info,.note{color:#444}.brandbar{background:white}.brandtitle{color:#111}.brandtitle small{color:#333}.formulabox,.break{color:#222;background:#eee}}
 
+
+/* WP-Auslegungscheck: ergänzt den bestehenden dunkelblauen Auftritt */
+.wp-wrap{margin:28px 0 34px;scroll-margin-top:16px}
+.wp-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:20px;flex-wrap:wrap}
+.wp-heading h2{color:#f2f8ff;font-size:clamp(26px,3vw,39px);line-height:1.13;letter-spacing:-.04em;margin:8px 0}
+.wp-heading p{color:#b2c9dd;max-width:760px;margin:9px 0 0}
+.wp-chip{border-radius:100px;border:1px solid #3c6b8f;background:#0f3658;padding:8px 13px;color:#99ddff;font-size:12px;font-weight:800;white-space:nowrap}
+.wp-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:22px;align-items:start}
+.wp-grid h3{margin:0 0 20px;font-size:19px;color:#d4ecff;letter-spacing:-.015em}
+.wp-form .fieldgrid{gap:12px}.wp-form .field>span{font-size:12px;min-height:33px;display:flex;align-items:end}
+.wp-form .field input{font-variant-numeric:tabular-nums}
+.wp-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wp-metric{background:#091e35;border:1px solid #325173;border-radius:12px;padding:13px 10px;display:flex;flex-direction:column;min-width:0}
+.wp-metric span{font-size:11px;color:#9ebbd6;line-height:1.35;min-height:45px}
+.wp-metric strong{display:block;color:#a6e2ff;font-size:clamp(18px,2.1vw,27px);line-height:1.2;margin:8px 0;letter-spacing:-.03em}
+.wp-metric small{color:#9eafbf;font-size:10px;line-height:1.3}
+.wp-explanation{background:#0b314e;border:1px solid #2e5a80;border-radius:12px;padding:13px 15px;color:#d5e8f7;font-size:13px;line-height:1.6;margin:17px 0}
+.wp-legend{display:flex;gap:11px 16px;flex-wrap:wrap;color:#b5cbe0;font-size:11px;margin:16px 0 8px}
+.wp-legend span{display:inline-flex;align-items:center;gap:7px}
+.wp-legend i{display:inline-block;width:22px;height:3px;border-radius:5px}
+.line-house{background:#72d7ff}.line-output{background:#ffa04a}.line-min{background:repeating-linear-gradient(90deg,#c5a6ff 0 5px,transparent 5px 8px)}.area-cycling{background:#f3947055;border:1px solid #ee9a7a}
+.wp-chart{margin:4px 0 14px;padding:12px 10px 8px;border:1px solid #2c4a68;border-radius:12px;background:#071b30;overflow:hidden}
+.wp-chart svg{width:100%;height:auto;max-height:350px;display:block}
+.wp-error{padding:16px;background:#65271f;border:1px solid #e29b7a;color:#fff4ea;border-radius:11px}
+.wp-advisory{margin-top:20px;color:#afc5da;line-height:1.7;font-size:12px;padding:16px 19px;background:#0b253e;border:1px solid #315270;border-radius:13px}
+.wp-advisory strong{color:#d8ecff}
+.wp-jump{display:inline-flex;gap:8px;align-items:center;margin-top:12px;padding:9px 15px;border:1px solid #5484a4;border-radius:10px;background:#ffffff13;color:#e6f5ff;text-decoration:none;font-size:13px;font-weight:750}
+.wp-jump:hover{background:#ffffff25}
+@media(max-width:930px){.wp-grid{grid-template-columns:1fr}}
+@media(max-width:570px){.wp-heading{gap:12px}.wp-form .fieldgrid{grid-template-columns:1fr 1fr}.wp-metrics{grid-template-columns:1fr}.wp-metric{padding:10px 13px;display:grid;grid-template-columns:1fr auto;gap:4px 12px}.wp-metric span{min-height:0}.wp-metric strong{grid-row:span 2;align-self:center;text-align:right}.wp-metric small{grid-column:1}.wp-grid .panel{padding:17px}.wp-form .field>span{font-size:11px;min-height:48px}.wp-chart{padding:6px 3px}}
+@media print{.wp-wrap{color:#111}.wp-heading h2,.wp-grid h3{color:#111}.wp-chart,.wp-advisory,.wp-explanation,.wp-metric{background:#fff;color:#111;box-shadow:none}.wp-explanation,.wp-advisory,.wp-metric span,.wp-metric strong{color:#111}}
+
 </style>
 </head>
 <body>
@@ -68,7 +100,7 @@ footer{border-top-color:#294363;background:#06172b;color:#91a9c1}footer b{color:
 <div><div class="brandtitle">Technik verstehen<small>mit <b>Robert</b></small></div><div class="brandsub">SHK-Wissen einfach erklärt</div></div>
 </a><div class="headlabel">Dein Heizungsrechner</div>
 </div></header>
-<section class="hero"><div class="wrap"><div class="eyebrow">Heizklar · Dein Energievergleich</div><h1>Weniger raten.<br>Besser rechnen.</h1><p>Was kostet dich Heizen mit Öl, Gas, Pellets oder Wärmepumpe? Vergleiche alle vier Systeme auf Grundlage desselben Wärmebedarfs – mit deinen eigenen Preisen.</p><div class="heroline"><span class="tag">01 / ÖL</span><span class="tag">02 / GAS</span><span class="tag">03 / PELLETS</span><span class="tag">04 / WÄRMEPUMPE</span></div></div></section>
+<section class="hero"><div class="wrap"><div class="eyebrow">Heizklar · Dein Energievergleich</div><h1>Weniger raten.<br>Besser rechnen.</h1><p>Was kostet dich Heizen mit Öl, Gas, Pellets oder Wärmepumpe? Vergleiche alle vier Systeme auf Grundlage desselben Wärmebedarfs – mit deinen eigenen Preisen.</p><div class="heroline"><span class="tag">01 / ÖL</span><span class="tag">02 / GAS</span><span class="tag">03 / PELLETS</span><span class="tag">04 / WÄRMEPUMPE</span></div><a class="wp-jump" href="#wp-auslegung">Wärmepumpe auslegen · Bivalenz &amp; Taktung ↓</a><div style="display:none"></div></div></section>
 <main class="wrap">
 <div class="layout"><div class="stack">
 <section class="panel" aria-labelledby="heatheading"><div class="sectiontitle"><span class="num">1</span><div><h2 id="heatheading">Dein Jahresverbrauch</h2><p class="muted">Was ist dir aus deiner Heizkostenabrechnung bekannt?</p></div></div>
@@ -107,6 +139,48 @@ footer{border-top-color:#294363;background:#06172b;color:#91a9c1}footer b{color:
 <div class="layout" style="margin-top:24px"><section class="panel"><h2>Lohnt sich ein Wechsel?</h2><p class="muted">Einfache Amortisation gegenüber deiner Vergleichsheizung.</p>
 <div class="fieldgrid" style="margin-top:18px"><label class="field"><span>Vergleichsheizung</span><select id="compareTo"><option value="oil">Ölheizung</option><option value="gas">Gasheizung</option><option value="pellet">Pelletheizung</option></select></label><label class="field"><span>Mehrinvestition Wärmepumpe · €</span><div class="control hasunit"><input id="investment" value="18000" inputmode="decimal"><span class="unit">€</span></div></label></div><p class="break" id="payback">–</p><p class="info">Zusätzliche Investition nach individuell bestätigten Zuschüssen, abzüglich der Alternative. Bei Weiterbetrieb einer Bestandsanlage: gesamte Nettoinvestition der WP. Ohne Zinsen, Preisänderungen, Reparaturen oder Ersatzinvestitionen.</p>
 </section><section class="panel"><h2>Nachvollziehbar bis zur Formel</h2><div class="formulabox" id="formulas"></div><details class="details"><summary>Annahmen, Grenzen &amp; Quellen</summary><p class="info">Die Modellrechnung nutzt 10 kWh/Liter Heizöl sowie den einstellbaren Pellet-Heizwert (Beispiel: 4,8 kWh/kg) und individuelle Jahresnutzungsgrade. Gaswerte sind bezogen auf abgerechnete kWh. Pelletpreise beziehen sich auf eine Tonne bzw. 1.000 kg. Die angezeigten Preise sind frei änderbare Beispielwerte und keine aktuellen Angebote. Die eingegebene JAZ steht für die gesamte Wärmepumpenanlage. Es handelt sich nicht um eine Heizlastberechnung nach DIN EN 12831, keine Förderzusage und keine Wirtschaftlichkeitsgarantie. Preise und Betriebskosten bitte selbst prüfen.</p></details></section></div>
+
+<!-- Zusatzmodul: vereinfachter WP-Auslegungscheck; getrennt von der Heizkostenrechnung. -->
+<section id="wp-auslegung" class="wp-wrap" aria-labelledby="wp-heading">
+  <div class="wp-heading">
+    <div><div class="eyebrow">Neu · Praxis & Wärmepumpenauslegung</div>
+    <h2 id="wp-heading">Wie groß sollte die Wärmepumpe sein?</h2>
+    <p>Vergleiche Heizlast und Verdichterleistung über der Außentemperatur. Erkenne den geschätzten Bivalenzpunkt und die Teillastbereiche, in denen Takten möglich wird.</p></div>
+    <span class="wp-chip">Interaktiver Auslegungscheck</span>
+  </div>
+  <div class="wp-grid">
+    <section class="panel wp-form" aria-label="Eingaben für Wärmepumpenauslegung">
+      <h3>1 · Gebäudedaten &amp; Leistung</h3>
+      <div class="fieldgrid">
+        <label class="field"><span>Heizlast am Auslegungspunkt</span><div class="control hasunit"><input id="wp-load" value="7" inputmode="decimal" aria-label="Heizlast in Kilowatt"><span class="unit">kW</span></div></label>
+        <label class="field"><span>Norm-Außentemperatur (NAT)</span><div class="control hasunit"><input id="wp-nat" value="-10" inputmode="decimal"><span class="unit">°C</span></div></label>
+        <label class="field"><span>Angenommene Raumtemperatur</span><div class="control hasunit"><input id="wp-room" value="20" inputmode="decimal"><span class="unit">°C</span></div></label>
+        <label class="field"><span>WP-Heizleistung bei NAT</span><div class="control hasunit"><input id="wp-at-nat" value="6" inputmode="decimal"><span class="unit">kW</span></div></label>
+        <label class="field"><span>WP-Heizleistung bei +7 °C</span><div class="control hasunit"><input id="wp-at-seven" value="7,5" inputmode="decimal"><span class="unit">kW</span></div></label>
+        <label class="field"><span>Min. thermische Leistung bei +7 °C</span><div class="control hasunit"><input id="wp-min" value="3,5" inputmode="decimal"><span class="unit">kW</span></div></label>
+      </div>
+      <p class="info">Herstellerangaben für dieselbe Vorlauftemperatur/Betriebsart eingeben. Die Mindestleistung wird im milden Temperaturbereich nur näherungsweise konstant angenommen. Die Heizlast muss separat fachgerecht bestimmt werden.</p>
+      <button class="btn secondary" type="button" id="wp-reset">Beispielwerte wiederherstellen</button>
+    </section>
+    <section class="panel wp-result" aria-live="polite" aria-label="Auslegungsergebnis">
+      <h3>2 · Ergebnis &amp; Betrieb</h3>
+      <div id="wp-error" class="wp-error" hidden></div>
+      <div id="wp-results">
+        <div class="wp-metrics">
+          <div class="wp-metric"><span>Geschätzter Bivalenzpunkt</span><strong id="wp-biv">–</strong><small id="wp-biv-help">Leistung = Heizlast</small></div>
+          <div class="wp-metric"><span>Heizstab bei NAT (Leistungsdefizit)</span><strong id="wp-backup">–</strong><small>Rechnerischer Spitzenbedarf</small></div>
+          <div class="wp-metric"><span>Beginn möglicher Taktneigung</span><strong id="wp-cycling">–</strong><small id="wp-cycle-help">Mindestleistung &gt; Heizlast</small></div>
+        </div>
+        <p class="wp-explanation" id="wp-explanation"></p>
+        <div class="wp-legend" aria-hidden="true"><span><i class="line-house"></i>Heizlast</span><span><i class="line-output"></i>WP-Heizleistung</span><span><i class="line-min"></i>Mindestleistung</span><span><i class="area-cycling"></i>Taktneigung</span></div>
+        <div id="wp-chart" class="wp-chart" role="img" aria-label="Vereinfachtes Liniendiagramm: Heizlast und Heizleistung über der Außentemperatur"></div>
+        <p class="info">Die orange gestrichelte Verlängerung oberhalb +7 °C ist nur eine Extrapolation, keine reale Herstellerkennlinie. Die eingefärbte Fläche kennzeichnet einen rechnerischen Teillastbereich – <strong>keine berechnete Anzahl von Verdichterstarts</strong>.</p>
+      </div>
+    </section>
+  </div>
+  <div class="wp-advisory"><strong>Wichtig für die Praxis:</strong> Dieser Auslegungscheck ist ein vereinfachtes Lernmodell. Keine Heizlastberechnung nach DIN EN 12831 und keine endgültige Geräteauslegung. Warmwasser, Heizgrenztemperatur, interne/solare Gewinne, Abtauung, Schall, Hydraulik, Pufferspeicher, reale Modulationskennfelder und Vorlauftemperatur bleiben unberücksichtigt.</div>
+</section>
+
 </main>
 <footer><div class="wrap"><b>TECHNIK VERSTEHEN MIT ROBERT</b> · SHK-Wissen einfach erklärt<br>Heizklar · Unabhängige Modellrechnung · Preise selbst festlegen. Zusammenhänge verstehen.</div></footer>
 <script>
@@ -161,4 +235,101 @@ get("reset").addEventListener("click",function(){Object.keys(defaultValues).forE
 get("print").addEventListener("click",function(){window.print()});
 update();
 })();
-</script></body></html>
+</script>
+<script>
+(function(){
+"use strict";
+var fields={"wp-load":"7","wp-nat":"-10","wp-room":"20","wp-at-nat":"6","wp-at-seven":"7,5","wp-min":"3,5"};
+var $=function(id){return document.getElementById(id)};
+var one=new Intl.NumberFormat("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1});
+function number(id){
+ var raw=$(id).value.trim().replace(/[\u00a0\u202f\s]/g,"");
+ if(!raw)return NaN;
+ if(raw.includes(",")&&raw.includes(".")){
+   if(raw.lastIndexOf(",")>raw.lastIndexOf("."))raw=raw.replace(/\./g,"").replace(",",".");
+   else raw=raw.replace(/,/g,"");
+ }else if(raw.includes(","))raw=raw.replace(",",".");
+ else if(/^[+-]?\d{1,3}(?:\.\d{3})+$/.test(raw))raw=raw.replace(/\./g,"");
+ var n=Number(raw);return Number.isFinite(n)?n:NaN;
+}
+function fmt(n){return one.format(n)}
+function sign(n){return n>0?"+":""}
+function updateSizing(){
+ var load=number("wp-load"),nat=number("wp-nat"),room=number("wp-room"),
+ atN=number("wp-at-nat"),at7=number("wp-at-seven"),min=number("wp-min");
+ var error=$("wp-error"),results=$("wp-results");
+ if(![load,nat,room,atN,at7,min].every(Number.isFinite)||load<=0||load>100||
+ nat< -25||nat>0||room<16||room>25||room<=nat+5||
+ atN<=0||atN>100||at7<=0||at7>100||min<=0||min>at7){
+  error.hidden=false;results.hidden=true;
+  error.textContent="Bitte gültige Werte eintragen: Heizlast und WP-Leistung > 0 kW, NAT −25 bis 0 °C, Raumtemperatur 16 bis 25 °C und Mindestleistung maximal so hoch wie die WP-Leistung bei +7 °C.";
+  return;
+ }
+ error.hidden=true;results.hidden=false;
+ var houseSlope=load/(room-nat);
+ function heat(t){return Math.max(0,load-houseSlope*(t-nat))}
+ var wpSlope=(at7-atN)/(7-nat);
+ function capacity(t){return atN+wpSlope*(t-nat)}
+ var deficit=Math.max(0,load-atN);
+ var bivalence=null;
+ if(load>=atN&&capacity(7)>=heat(7)){
+   var denom=houseSlope+wpSlope;
+   if(denom>0){var test=nat+(load-atN)/denom;if(test>=nat-1e-8&&test<=7+1e-8)bivalence=test}
+ }
+ var threshold=room-min/houseSlope;
+ var riskFrom=Math.max(5,threshold),riskPresent=riskFrom<15;
+ $("wp-biv").textContent=bivalence===null?"nicht bestimmbar":(sign(bivalence)+fmt(bivalence)+" °C");
+ $("wp-biv-help").textContent=bivalence!==null?"Im vereinfachten Bereich NAT bis +7 °C":deficit===0?"Bei NAT rechnerisch kein Defizit":"Kein Schnittpunkt zwischen NAT und +7 °C";
+ $("wp-backup").textContent=fmt(deficit)+" kW";
+ var cyclingText,cycleHelp;
+ if(threshold<=5){cyclingText="ab ca. +5 °C";cycleHelp="Im gesamten Bereich +5 bis +15 °C";}
+ else if(threshold>=15){cyclingText="oberhalb +15 °C";cycleHelp="Keine rechnerische Unterdeckung im Bereich +5 bis +15 °C";}
+ else{cyclingText="ab ca. "+sign(threshold)+fmt(threshold)+" °C";cycleHelp="Im milden Temperaturbereich";}
+ $("wp-cycling").textContent=cyclingText;
+ $("wp-cycle-help").textContent=cycleHelp;
+ var note=deficit>0?
+  "Bei der NAT fehlen der Wärmepumpe rechnerisch "+fmt(deficit)+" kW. Diese Leistung müsste ein Zusatzwärmeerzeuger bereitstellen, falls keine andere ausreichende Wärmequelle vorhanden ist. ":
+  "Am Auslegungspunkt deckt die eingegebene Wärmepumpe die Heizlast rechnerisch ohne Heizstab. ";
+ note+=riskPresent?
+  "Ab der markierten Außentemperatur liegt die angenommene Mindestleistung über der Gebäudeheizlast. Der Verdichter kann dann unter diesen Modellannahmen nicht dauerhaft kontinuierlich laufen; wie häufig er startet, hängt von Regelung und Speicherfähigkeit ab.":
+  "Im dargestellten milden Bereich liegt die Heizlast rechnerisch nicht unter der angesetzten Mindestleistung.";
+ $("wp-explanation").textContent=note;
+ renderChart({nat:nat,load:load,room:room,atN:atN,at7:at7,min:min,bivalence:bivalence,threshold:threshold,heat:heat,capacity:capacity,riskPresent:riskPresent,riskFrom:riskFrom});
+}
+function renderChart(c){
+ var svgW=660,svgH=310,left=54,right=16,top=20,bottom=52;
+ var xMin=c.nat,xMax=15,yMin=0,yMax=Math.max(c.load,c.atN,c.at7,c.min,c.capacity(15),c.heat(15))*1.12;
+ if(yMax<2)yMax=2;
+ var x=function(t){return left+(t-xMin)/(xMax-xMin)*(svgW-left-right)};
+ var y=function(q){return top+(yMax-Math.max(0,q))/yMax*(svgH-top-bottom)};
+ var plotBottom=svgH-bottom;
+ var parts=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" role="img" aria-label="Gebäudeheizlast, geschätzte Wärmepumpenleistung und Mindestleistung über der Außentemperatur">'];
+ if(c.riskPresent){
+  var x1=x(c.riskFrom),x2=x(15);
+  parts.push('<rect x="'+x1.toFixed(2)+'" y="'+top+'" width="'+Math.max(0,x2-x1).toFixed(2)+'" height="'+(plotBottom-top)+'" fill="#f39470" opacity=".14"/>');
+ }
+ var ticks=[0,1,2,3,4].map(function(i){return yMax*i/4});
+ ticks.forEach(function(q){var yy=y(q).toFixed(2);parts.push('<line x1="'+left+'" y1="'+yy+'" x2="'+(svgW-right)+'" y2="'+yy+'" stroke="#2b4967" stroke-width="1"/><text x="'+(left-9)+'" y="'+(+yy+4)+'" fill="#a5bdd6" font-size="12" text-anchor="end">'+fmt(q)+'</text>')});
+ var xTicks=[c.nat,-15,-10,-5,0,5,7,10,15].filter(function(t,i,a){return t>=xMin&&t<=xMax&&a.indexOf(t)===i}).sort(function(a,b){return a-b});
+ xTicks.forEach(function(t){var xx=x(t).toFixed(2);parts.push('<line x1="'+xx+'" y1="'+top+'" x2="'+xx+'" y2="'+plotBottom+'" stroke="#213c58" stroke-width="1"/><text x="'+xx+'" y="'+(plotBottom+21)+'" fill="#adc4dc" font-size="12" text-anchor="middle">'+(t>0?"+":"")+t+'°</text>')});
+ parts.push('<text x="12" y="15" font-size="12" fill="#a8c5de">kW</text><text x="'+(svgW-16)+'" y="'+(svgH-8)+'" font-size="12" fill="#a8c5de" text-anchor="end">Außentemperatur (°C)</text>');
+ function line(points,color,width,dashed){return '<polyline points="'+points.map(function(p){return x(p[0]).toFixed(2)+','+y(p[1]).toFixed(2)}).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"'+(dashed?' stroke-dasharray="'+dashed+'"':'')+'/>'}
+ var pts=[];for(var t=xMin;t<=15+.0001;t+=(15-xMin)/60)pts.push([t,c.heat(t)]);pts.push([15,c.heat(15)]);
+ parts.push(line(pts,"#72d7ff",3.3,null));
+ var pp=[];for(var i=0;i<=30;i++){var tx=c.nat+(7-c.nat)*i/30;pp.push([tx,c.capacity(tx)])}
+ parts.push(line(pp,"#ffa04a",3.4,null));
+ var pe=[];for(var j=0;j<=15;j++){var tex=7+(15-7)*j/15;pe.push([tex,c.capacity(tex)])}
+ parts.push(line(pe,"#ffa04a",2,"6 6"));
+ if(c.nat<=5){parts.push(line([[5,c.min],[15,c.min]],"#c5a6ff",2.4,"7 6"))}
+ if(c.bivalence!==null){var bx=x(c.bivalence),by=y(c.heat(c.bivalence));parts.push('<circle cx="'+bx.toFixed(2)+'" cy="'+by.toFixed(2)+'" r="5.5" fill="#fff" stroke="#ffa04a" stroke-width="2.5"/>')}
+ if(c.riskPresent){var cx=x(c.riskFrom),cy=y(c.heat(c.riskFrom));parts.push('<circle cx="'+cx.toFixed(2)+'" cy="'+cy.toFixed(2)+'" r="4.8" fill="#c5a6ff"/>')}
+ parts.push('</svg>');
+ $("wp-chart").innerHTML=parts.join("");
+}
+Object.keys(fields).forEach(function(id){$(id).addEventListener("input",updateSizing);$(id).addEventListener("change",updateSizing)});
+$("wp-reset").addEventListener("click",function(){Object.keys(fields).forEach(function(id){$(id).value=fields[id]});updateSizing()});
+updateSizing();
+})();
+</script>
+
+</body></html>
